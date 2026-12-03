@@ -54,8 +54,10 @@ website:
 format:
   html:
     theme: 
-      light: [sandstone, theme.scss]
-      dark: [slate, theme.scss]
+      # theme.scss last: Quarto reads the defaults of later files first,
+      # so its CAIS palette is defined before cais-light/cais-dark use it
+      light: [sandstone, cais-light.scss, theme.scss]
+      dark: [slate, cais-dark.scss, theme.scss]
     toc: true
     comments:
       hypothesis: true

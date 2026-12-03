@@ -1,4 +1,18 @@
 /*-- scss:defaults --*/
+// CAIS corporate design (CAIS-Manual-PPT.pdf, "Farben 1/2" and "Schriften").
+// Shared by light and dark mode; mode-specific choices live in cais-light.scss / cais-dark.scss.
+$cais-blue:      #009dd2;  // Primär, Pantone 7460
+$cais-lightgray: #ebeae4;  // Sekundär, Hellgrau
+$cais-darkgray:  #858585;  // Sekundär, Dunkelgrau
+$cais-red:       #de7b73;  // Sekundär, Rot
+$cais-petrol:    #006887;  // chart palette; dark enough for small text on white
+$cais-brick:     #9e4f40;  // chart palette; dark enough for white text
+
+$primary: $cais-blue;
+$web-font-path: "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap";
+$font-family-sans-serif: Roboto, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+$headings-font-weight: 500;
+
 // Tier colors = badge metals; the same values fill the graph boxes (build_criteria.R)
 $tier-1: #cd7f32;  // Bronze
 $tier-2: #c0c0c0;  // Silver
@@ -9,11 +23,11 @@ $tier-3: #ffd700;  // Gold
 .badge.tier-2 { background-color: $tier-2; }
 .badge.tier-3 { background-color: $tier-3; }
 .badge.tier-1, .badge.tier-2, .badge.tier-3 { color: #212529; }  // white text is unreadable on the metals
-.badge.status-core { background-color: #b03a2e; }
+.badge.status-core { background-color: $cais-brick; }  // CAIS red itself is too light for white text
 .badge.status-recommended { background-color: #6c757d; }
 .badge.reason { background-color: transparent; color: var(--bs-secondary-color); border: 1px solid var(--bs-border-color); font-weight: 500; cursor: pointer; }
 .badge.reason::after, .col-info::after { content: "\F431"; font-family: "bootstrap-icons"; font-weight: normal; margin-left: .3em; }  // info-circle icon
-.col-info { cursor: pointer; }  // column headers of the "In the corpus" table
+.col-info { cursor: pointer; }  // row labels in the "In the corpus" panels
 .popover-body p:last-child { margin-bottom: 0; }
 .quarto-title .subtitle .badge { font-size: .75rem; }
 
@@ -31,10 +45,22 @@ tr:has(span:target) { background-color: var(--bs-warning-bg-subtle); }
 // Criterion names in the overview tables wrap between words only
 .criteria-table td:first-child { min-width: 11rem; overflow-wrap: normal; word-break: normal; }
 
-// "In the corpus" table: columns fit their content, and it scrolls in its own box on narrow screens
-.corpus-table { overflow-x: auto; font-size: .875em; }
-.corpus-table col { width: auto !important; }
-.corpus-table th, .corpus-table td { padding-left: .4rem; padding-right: .4rem; }
+// "In the corpus": one panel per question, side by side (stacked on phones). Each bar adds
+// up to 100%; the swatch before a row label matches its bar segment.
+div.columns.corpus-panels { display: flex; gap: 2rem; }  // outranks the theme's div.columns { display: initial }
+.corpus-panels > .column { flex: 1 1 0; width: auto !important; min-width: 0; }
+@media (max-width: 575.98px) { div.columns.corpus-panels { flex-direction: column; gap: 0; } }
+.share-bar { display: flex; height: .6rem; border-radius: .3rem; overflow: hidden; margin: .4rem 0 .5rem; background: var(--bs-secondary-bg); }
+.swatch { display: inline-block; width: .7em; height: .7em; border-radius: 2px; margin-right: .45em; }
+.corpus-panels table { font-size: .9em; margin-bottom: .75rem; }
+.corpus-panels td { padding: .2rem .4rem; }
+.corpus-panels .sub { display: inline-block; padding-left: 1.15em; font-size: .9em; color: var(--bs-secondary-color); }
+.seg-injunctive { background:  #006887; }  // framing: one teal ramp, darkest = most prescriptive
+.seg-descriptive { background: #50abb7; }
+.seg-tacit { background: #94c2a3; }
+.seg-automatable { background: #59283f; }  // automation: purple, "unclear" in neutral gray
+.seg-manual-check { background: #9e4f40; }
+.seg-automation-unclear { background: $cais-darkgray; }
 
 // Graphs fill the page width and scroll sideways on narrow screens
 .graph-scroll { overflow-x: auto; }

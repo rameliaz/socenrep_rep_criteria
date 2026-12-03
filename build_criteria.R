@@ -176,13 +176,46 @@ column_help <- tibble(line = section[cumsum(str_starts(section, "#")) == 0]) |>
   summarise(content = paste0("<p>", text, "</p>", collapse = ""), .by = column)
 no_help <- setdiff(corpus_cols, column_help$column)
 if (length(no_help)) warning("No definition under '### In the corpus' in about.qmd for: ", toString(no_help))
-corpus_header <- tibble(column = corpus_cols) |>
-  left_join(column_help, by = "column") |>
-  mutate(cell = if_else(is.na(content), column, popover_span(
-    column, ".col-info", column, paste0(content, "<a href='../../about.html#in-the-corpus'>All column definitions</a>")))) |>
-  pull(cell) |>
-  paste(collapse = " | ")
-corpus_header <- paste0("| ", corpus_header, " |")
+# A label that opens the about.qmd definition of `key` (plain text if it has none)
+corpus_info <- function(key, label = key) {
+  content <- column_help$content[match(key, column_help$column)]
+  if (is.na(content)) return(label)
+  popover_span(label, ".col-info", key, paste0(content, "<a href='../../about.html#in-the-corpus'>All column definitions</a>"))
+}
+
+# Label next to each share in the "In the corpus" panels, e.g. "27 · 90%".
+# n = number of sources (integer vector), pct = the workbook's share with one decimal.
+share_label <- function(n, pct) {
+  # One decimal for every share, a plain 0 when no source falls in the category
+  if_else(n == 0, "0", paste0(n, " · ", sprintf("%.1f", pct), "%"))
+}
+
+# "In the corpus": one panel per question. Its bar adds up to 100%, and each row gives
+# the count behind a share, recovered as pct x sources (exact for shares rounded to 0.1%).
+share_panel <- function(r, title, keys, labels, pct, sub = NULL) {
+  n <- round(pct * r$sources / 100)
+  if (sum(n) != r$sources) warning(glue("{r$criterion}: '{title}' counts add up to {sum(n)}, not {r$sources}"))
+  segs <- glue('<span class="seg-{slug(keys)}" style="width: {pct}%"></span>')
+  bar <- glue('<div class="share-bar" role="img" aria-label="{paste0(labels, " ", pct, "%", collapse = ", ")}">',
+              '{paste(segs, collapse = "")}</div>')
+  rows <- glue("| []{{.swatch .seg-{slug(keys)}}}{map2_chr(keys, labels, corpus_info)} | {share_label(n, pct)} |")
+  c(glue("**{title}**"), "", "```{=html}", bar, "```", "", "| | |", "|:--|--:|",
+    append(rows, if (n[1] > 0) sub, after = 1), "")
+}
+
+corpus_section <- function(r) {
+  automatable <- round(r$pct_automatable_yes * r$sources / 100)
+  llm <- glue("| [{corpus_info('LLM sources', 'of which LLM-based')}]{{.sub}} | {r$llm_sources} of {automatable} |")
+  c(glue("**{r$sources}** {corpus_info('Sources', if (r$sources == 1) 'source mentions' else 'sources mention')} this criterion."), "",
+    ":::: {.columns .corpus-panels}", "::: {.column width=\"50%\"}",
+    share_panel(r, "How sources frame it", c("Injunctive", "Descriptive", "Tacit"), c("Injunctive", "Descriptive", "Tacit"),
+                c(r$pct_injunctive, r$pct_descriptive, r$pct_tacit)),
+    ":::", "::: {.column width=\"50%\"}",
+    share_panel(r, "Can it be checked automatically?", c("Automatable", "Manual check", "Automation unclear"),
+                c("Automatable", "Manual check", "Unclear"),
+                c(r$pct_automatable_yes, r$pct_automatable_no, r$pct_automatable_unclear), sub = llm),
+    ":::", "::::")
+}
 
 # Popover on the core-reason badge: both rules from the Addinfo explanation of
 # core_reason, with the criterion's own rule in bold
@@ -261,12 +294,7 @@ render_criterion <- function(r) {
     ":::", "::::", "",
     paste0("## In the corpus [[]{.bi .bi-info-circle}](../../about.qmd#in-the-corpus ",
            "\"What these numbers mean\"){.heading-info aria-label=\"What these numbers mean\"}"), "",
-    "::: {.corpus-table}",
-    corpus_header,
-    "|--:|--:|--:|--:|--:|--:|--:|--:|",
-    glue("| {r$sources} | {r$pct_injunctive}% | {r$pct_descriptive}% | {r$pct_tacit}% | {r$pct_automatable_yes}% | ",
-         "{r$pct_automatable_no}% | {r$pct_automatable_unclear}% | {r$llm_sources} |"),
-    ":::", "",
+    corpus_section(r), "",
     glue("## Text evidence ({n_word(nrow(ev), 'quote')})"), "",
     "::: {.callout-note collapse=\"true\" appearance=\"minimal\" title=\"Show quotes\"}",
     paste(ev$item, collapse = "\n\n---\n\n"),

@@ -1,5 +1,5 @@
 ---
-title: "About"
+title: "About the Project"
 toc: false
 ---
 
@@ -7,7 +7,9 @@ toc: false
 
 Studies have repeatedly found that a substantial share of published research in economics and the social sciences cannot be reproduced. Checking reproducibility takes a lot of time and earns little recognition, so it often gets skipped, whether authors are checking their own work or editors, reviewers and other researchers are checking someone else's.
 
-SocEnRep develops and evaluates an e-research toolchain that automates these checks. The toolchain takes a paper (PDF or HTML) and its replication package (code and data), runs the Stata or R code, compares the results with the regression tables in the paper, and reports any inconsistencies. It is built for authors, reviewers and journal editors. The information it extracts, such as regression specifications and results, will also go into a searchable database for meta-research. Training materials and workshops, mainly for early-career researchers, support the use of the tools.
+SocEnRep develops and evaluates an e-research toolchain that automates these checks. The toolchain takes a paper (PDF or HTML) and its supplements (code, data, README), runs the Stata or R code, compares the results with the regression tables in the paper, and reports any inconsistencies. It is built for authors, reviewers and journal editors. The information it extracts, such as regression specifications and results, will also go into a searchable database for meta-research. Training materials and workshops, mainly for early-career researchers, support the use of the tools.
+
+The early version of the toolchain development can be accessed on [<i class="bi bi-github"></i> repboxr](https://repboxr.r-universe.dev/packages).
 
 ## This rubric
 

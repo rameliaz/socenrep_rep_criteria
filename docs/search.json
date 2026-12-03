@@ -89,7 +89,7 @@
     "href": "criteria/tier-3/table-and-figure-match.html#in-the-corpus",
     "title": "Table and figure match",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n24\n54.2%\n4.2%\n41.7%\n16.7%\n20.8%\n62.5%\n1",
+    "text": "In the corpus \n24 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n13 · 54.2%\n\n\nDescriptive\n1 · 4.2%\n\n\nTacit\n10 · 41.7%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n4 · 16.7%\n\n\nof which LLM-based\n1 of 4\n\n\nManual check\n5 · 20.8%\n\n\nUnclear\n15 · 62.5%",
     "crumbs": [
       "Criteria",
       "Tier 3 · Reproducible - Gold",
@@ -149,7 +149,7 @@
     "href": "criteria/tier-3/codes-consistent-with-claims.html#in-the-corpus",
     "title": "Codes consistent with claims",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n17\n47.1%\n0%\n52.9%\n23.5%\n5.9%\n70.6%\n3",
+    "text": "In the corpus \n17 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n8 · 47.1%\n\n\nDescriptive\n0\n\n\nTacit\n9 · 52.9%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n4 · 23.5%\n\n\nof which LLM-based\n3 of 4\n\n\nManual check\n1 · 5.9%\n\n\nUnclear\n12 · 70.6%",
     "crumbs": [
       "Criteria",
       "Tier 3 · Reproducible - Gold",
@@ -209,7 +209,7 @@
     "href": "criteria/tier-2/version-control.html#in-the-corpus",
     "title": "Version control",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n12\n66.7%\n0%\n33.3%\n50%\n0%\n50%\n0",
+    "text": "In the corpus \n12 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n8 · 66.7%\n\n\nDescriptive\n0\n\n\nTacit\n4 · 33.3%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n6 · 50.0%\n\n\nof which LLM-based\n0 of 6\n\n\nManual check\n0\n\n\nUnclear\n6 · 50.0%",
     "crumbs": [
       "Criteria",
       "Tier 2 · Executable - Silver",
@@ -269,7 +269,7 @@
     "href": "criteria/tier-2/path-resolution.html#in-the-corpus",
     "title": "Path resolution",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n30\n36.7%\n0%\n63.3%\n50%\n16.7%\n33.3%\n4",
+    "text": "In the corpus \n30 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n11 · 36.7%\n\n\nDescriptive\n0\n\n\nTacit\n19 · 63.3%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n15 · 50.0%\n\n\nof which LLM-based\n4 of 15\n\n\nManual check\n5 · 16.7%\n\n\nUnclear\n10 · 33.3%",
     "crumbs": [
       "Criteria",
       "Tier 2 · Executable - Silver",
@@ -329,7 +329,7 @@
     "href": "criteria/tier-2/dependency-resolution.html#in-the-corpus",
     "title": "Dependency resolution",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n59\n55.9%\n1.7%\n42.4%\n47.5%\n5.1%\n47.5%\n5",
+    "text": "In the corpus \n59 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n33 · 55.9%\n\n\nDescriptive\n1 · 1.7%\n\n\nTacit\n25 · 42.4%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n28 · 47.5%\n\n\nof which LLM-based\n5 of 28\n\n\nManual check\n3 · 5.1%\n\n\nUnclear\n28 · 47.5%",
     "crumbs": [
       "Criteria",
       "Tier 2 · Executable - Silver",
@@ -389,7 +389,7 @@
     "href": "criteria/tier-2/commands-logs-traceability.html#in-the-corpus",
     "title": "Commands logs traceability",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n1\n100%\n0%\n0%\n0%\n0%\n100%\n0",
+    "text": "In the corpus \n1 source mentions this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n1 · 100.0%\n\n\nDescriptive\n0\n\n\nTacit\n0\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n0\n\n\nManual check\n0\n\n\nUnclear\n1 · 100.0%",
     "crumbs": [
       "Criteria",
       "Tier 2 · Executable - Silver",
@@ -449,7 +449,7 @@
     "href": "criteria/tier-2/code-runs-without-manual-intervention.html#in-the-corpus",
     "title": "Code runs without manual intervention",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n4\n50%\n0%\n50%\n100%\n0%\n0%\n2",
+    "text": "In the corpus \n4 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n2 · 50.0%\n\n\nDescriptive\n0\n\n\nTacit\n2 · 50.0%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n4 · 100.0%\n\n\nof which LLM-based\n2 of 4\n\n\nManual check\n0\n\n\nUnclear\n0",
     "crumbs": [
       "Criteria",
       "Tier 2 · Executable - Silver",
@@ -509,7 +509,7 @@
     "href": "criteria/tier-1/license.html#in-the-corpus",
     "title": "License",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n30\n90%\n3.3%\n6.7%\n3.3%\n16.7%\n80%\n0",
+    "text": "In the corpus \n30 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n27 · 90.0%\n\n\nDescriptive\n1 · 3.3%\n\n\nTacit\n2 · 6.7%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n1 · 3.3%\n\n\nof which LLM-based\n0 of 1\n\n\nManual check\n5 · 16.7%\n\n\nUnclear\n24 · 80.0%",
     "crumbs": [
       "Criteria",
       "Tier 1 · Available - Bronze",
@@ -569,7 +569,7 @@
     "href": "criteria/tier-1/data-provenance.html#in-the-corpus",
     "title": "Data provenance",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n48\n70.8%\n2.1%\n27.1%\n10.4%\n10.4%\n79.2%\n0",
+    "text": "In the corpus \n48 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n34 · 70.8%\n\n\nDescriptive\n1 · 2.1%\n\n\nTacit\n13 · 27.1%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n5 · 10.4%\n\n\nof which LLM-based\n0 of 5\n\n\nManual check\n5 · 10.4%\n\n\nUnclear\n38 · 79.2%",
     "crumbs": [
       "Criteria",
       "Tier 1 · Available - Bronze",
@@ -629,7 +629,7 @@
     "href": "criteria/tier-1/code-deposit.html#in-the-corpus",
     "title": "Code deposit",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n103\n80.6%\n6.8%\n12.6%\n1%\n8.7%\n90.3%\n1",
+    "text": "In the corpus \n103 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n83 · 80.6%\n\n\nDescriptive\n7 · 6.8%\n\n\nTacit\n13 · 12.6%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n1 · 1.0%\n\n\nof which LLM-based\n1 of 1\n\n\nManual check\n9 · 8.7%\n\n\nUnclear\n93 · 90.3%",
     "crumbs": [
       "Criteria",
       "Tier 1 · Available - Bronze",
@@ -710,7 +710,7 @@
     "href": "criteria/tier-1/artifacts-longevity-sustainability.html#in-the-corpus",
     "title": "Artifacts longevity/sustainability",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n9\n100%\n0%\n0%\n0%\n0%\n100%\n0",
+    "text": "In the corpus \n9 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n9 · 100.0%\n\n\nDescriptive\n0\n\n\nTacit\n0\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n0\n\n\nManual check\n0\n\n\nUnclear\n9 · 100.0%",
     "crumbs": [
       "Criteria",
       "Tier 1 · Available - Bronze",
@@ -770,7 +770,7 @@
     "href": "criteria/tier-1/data-deposit.html#in-the-corpus",
     "title": "Data deposit",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n94\n76.6%\n9.6%\n13.8%\n1.1%\n7.4%\n91.5%\n0",
+    "text": "In the corpus \n94 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n72 · 76.6%\n\n\nDescriptive\n9 · 9.6%\n\n\nTacit\n13 · 13.8%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n1 · 1.1%\n\n\nof which LLM-based\n0 of 1\n\n\nManual check\n7 · 7.4%\n\n\nUnclear\n86 · 91.5%",
     "crumbs": [
       "Criteria",
       "Tier 1 · Available - Bronze",
@@ -830,7 +830,7 @@
     "href": "criteria/tier-1/documentation.html#in-the-corpus",
     "title": "Documentation",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n83\n77.1%\n3.6%\n19.3%\n13.3%\n7.2%\n79.5%\n1",
+    "text": "In the corpus \n83 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n64 · 77.1%\n\n\nDescriptive\n3 · 3.6%\n\n\nTacit\n16 · 19.3%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n11 · 13.3%\n\n\nof which LLM-based\n1 of 11\n\n\nManual check\n6 · 7.2%\n\n\nUnclear\n66 · 79.5%",
     "crumbs": [
       "Criteria",
       "Tier 1 · Available - Bronze",
@@ -890,7 +890,7 @@
     "href": "criteria/tier-2/code-annotation.html#in-the-corpus",
     "title": "Code annotation",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n6\n83.3%\n0%\n16.7%\n0%\n0%\n100%\n0",
+    "text": "In the corpus \n6 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n5 · 83.3%\n\n\nDescriptive\n0\n\n\nTacit\n1 · 16.7%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n0\n\n\nManual check\n0\n\n\nUnclear\n6 · 100.0%",
     "crumbs": [
       "Criteria",
       "Tier 2 · Executable - Silver",
@@ -950,7 +950,7 @@
     "href": "criteria/tier-2/coding-error-handling.html#in-the-corpus",
     "title": "Coding error handling",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n28\n53.6%\n0%\n46.4%\n17.9%\n32.1%\n50%\n3",
+    "text": "In the corpus \n28 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n15 · 53.6%\n\n\nDescriptive\n0\n\n\nTacit\n13 · 46.4%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n5 · 17.9%\n\n\nof which LLM-based\n3 of 5\n\n\nManual check\n9 · 32.1%\n\n\nUnclear\n14 · 50.0%",
     "crumbs": [
       "Criteria",
       "Tier 2 · Executable - Silver",
@@ -1010,7 +1010,7 @@
     "href": "criteria/tier-2/computing-environment.html#in-the-corpus",
     "title": "Computing environment",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n69\n58%\n2.9%\n39.1%\n40.6%\n4.3%\n55.1%\n2",
+    "text": "In the corpus \n69 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n40 · 58.0%\n\n\nDescriptive\n2 · 2.9%\n\n\nTacit\n27 · 39.1%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n28 · 40.6%\n\n\nof which LLM-based\n2 of 28\n\n\nManual check\n3 · 4.3%\n\n\nUnclear\n38 · 55.1%",
     "crumbs": [
       "Criteria",
       "Tier 2 · Executable - Silver",
@@ -1070,7 +1070,7 @@
     "href": "criteria/tier-2/dynamic-code-inspection.html#in-the-corpus",
     "title": "Dynamic code inspection",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n1\n100%\n0%\n0%\n0%\n0%\n100%\n0",
+    "text": "In the corpus \n1 source mentions this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n1 · 100.0%\n\n\nDescriptive\n0\n\n\nTacit\n0\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n0\n\n\nManual check\n0\n\n\nUnclear\n1 · 100.0%",
     "crumbs": [
       "Criteria",
       "Tier 2 · Executable - Silver",
@@ -1130,7 +1130,7 @@
     "href": "criteria/tier-2/test-code-coverage.html#in-the-corpus",
     "title": "Test code coverage",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n1\n100%\n0%\n0%\n0%\n0%\n100%\n0",
+    "text": "In the corpus \n1 source mentions this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n1 · 100.0%\n\n\nDescriptive\n0\n\n\nTacit\n0\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n0\n\n\nManual check\n0\n\n\nUnclear\n1 · 100.0%",
     "crumbs": [
       "Criteria",
       "Tier 2 · Executable - Silver",
@@ -1190,7 +1190,7 @@
     "href": "criteria/tier-2/workflow-reproduction-tree.html#in-the-corpus",
     "title": "Workflow/reproduction tree",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n1\n0%\n0%\n100%\n100%\n0%\n0%\n0",
+    "text": "In the corpus \n1 source mentions this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n0\n\n\nDescriptive\n0\n\n\nTacit\n1 · 100.0%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n1 · 100.0%\n\n\nof which LLM-based\n0 of 1\n\n\nManual check\n0\n\n\nUnclear\n0",
     "crumbs": [
       "Criteria",
       "Tier 2 · Executable - Silver",
@@ -1250,7 +1250,7 @@
     "href": "criteria/tier-3/numerical-output-match.html#in-the-corpus",
     "title": "Numerical output match",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n49\n69.4%\n8.2%\n22.4%\n16.3%\n10.2%\n73.5%\n4",
+    "text": "In the corpus \n49 sources mention this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n34 · 69.4%\n\n\nDescriptive\n4 · 8.2%\n\n\nTacit\n11 · 22.4%\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n8 · 16.3%\n\n\nof which LLM-based\n4 of 8\n\n\nManual check\n5 · 10.2%\n\n\nUnclear\n36 · 73.5%",
     "crumbs": [
       "Criteria",
       "Tier 3 · Reproducible - Gold",
@@ -1310,7 +1310,7 @@
     "href": "criteria/tier-3/third-party-certification.html#in-the-corpus",
     "title": "Third-party certification",
     "section": "In the corpus ",
-    "text": "In the corpus \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSources\nInjunctive\nDescriptive\nTacit\nAutomatable\nManual check\nAutomation unclear\nLLM sources\n\n\n\n\n1\n100%\n0%\n0%\n0%\n100%\n0%\n0",
+    "text": "In the corpus \n1 source mentions this criterion.\n\n\nHow sources frame it\n\n\n\n\n\n\n\n\nInjunctive\n1 · 100.0%\n\n\nDescriptive\n0\n\n\nTacit\n0\n\n\n\n\nCan it be checked automatically?\n\n\n\n\n\n\n\n\nAutomatable\n0\n\n\nManual check\n1 · 100.0%\n\n\nUnclear\n0",
     "crumbs": [
       "Criteria",
       "Tier 3 · Reproducible - Gold",
@@ -1376,28 +1376,28 @@
   {
     "objectID": "project.html",
     "href": "project.html",
-    "title": "About",
+    "title": "About the Project",
     "section": "",
-    "text": "SocEnRep: Automating Reproducibility in Economics and the Social Sciences is a project funded by the German Research Foundation (DFG).\nStudies have repeatedly found that a substantial share of published research in economics and the social sciences cannot be reproduced. Checking reproducibility takes a lot of time and earns little recognition, so it often gets skipped, whether authors are checking their own work or editors, reviewers and other researchers are checking someone else’s.\nSocEnRep develops and evaluates an e-research toolchain that automates these checks. The toolchain takes a paper (PDF or HTML) and its replication package (code and data), runs the Stata or R code, compares the results with the regression tables in the paper, and reports any inconsistencies. It is built for authors, reviewers and journal editors. The information it extracts, such as regression specifications and results, will also go into a searchable database for meta-research. Training materials and workshops, mainly for early-career researchers, support the use of the tools."
+    "text": "SocEnRep: Automating Reproducibility in Economics and the Social Sciences is a project funded by the German Research Foundation (DFG).\nStudies have repeatedly found that a substantial share of published research in economics and the social sciences cannot be reproduced. Checking reproducibility takes a lot of time and earns little recognition, so it often gets skipped, whether authors are checking their own work or editors, reviewers and other researchers are checking someone else’s.\nSocEnRep develops and evaluates an e-research toolchain that automates these checks. The toolchain takes a paper (PDF or HTML) and its supplements (code, data, README), runs the Stata or R code, compares the results with the regression tables in the paper, and reports any inconsistencies. It is built for authors, reviewers and journal editors. The information it extracts, such as regression specifications and results, will also go into a searchable database for meta-research. Training materials and workshops, mainly for early-career researchers, support the use of the tools.\nThe early version of the toolchain development can be accessed on  repboxr."
   },
   {
     "objectID": "project.html#this-rubric",
     "href": "project.html#this-rubric",
-    "title": "About",
+    "title": "About the Project",
     "section": "This rubric",
     "text": "This rubric\nThe rubric comes from the project’s work at the Center for Advanced Internet Studies (CAIS), which covers requirements analysis and best practices, reproducibility badges, and dissemination and training. Its criteria are drawn from a scoping review of 145 publications on assessing reproducibility, listed on the Sources page. The rubric is a working draft of the criteria for the Bronze, Silver and Gold badges described on the Badge pipeline page."
   },
   {
     "objectID": "project.html#team",
     "href": "project.html#team",
-    "title": "About",
+    "title": "About the Project",
     "section": "Team",
     "text": "Team\nThe principal investigators are Johannes Breuer (CAIS), Arnim Bleier (GESIS – Leibniz Institute for the Social Sciences), Jörg Ankel-Peters (RWI – Leibniz Institute for Economic Research), and Sebastian Kranz, Alexander Rieber and Ansgar Scherp (Ulm University).\nThe team at CAIS is Johannes Breuer and Rizqy Amelia Zein."
   },
   {
     "objectID": "project.html#more-information",
     "href": "project.html#more-information",
-    "title": "About",
+    "title": "About the Project",
     "section": "More information",
     "text": "More information\n\nSocEnRep in DFG’s GEPRIS, the DFG’s project database (project number 551687338)\nSocEnRep at CAIS"
   }

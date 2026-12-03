@@ -1,0 +1,8 @@
+/*-- scss:defaults --*/
+// Dark mode: Slate's dark surfaces, CAIS blue as the accent. Palette: theme.scss.
+$link-color: lighten($cais-blue, 15%);
+$headings-color: lighten($cais-blue, 10%);
+$navbar-hl: $cais-blue;
+
+/*-- scss:rules --*/
+#quarto-header .navbar { border-bottom: 4px solid $cais-blue; }

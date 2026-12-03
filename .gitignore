@@ -19,3 +19,6 @@ desktop.ini
 /site_libs/
 
 **/*.quarto_ipynb
+
+# Internal CAIS design manual: reference for theme.scss, not for the public repo
+CAIS-Manual-PPT.pdf
