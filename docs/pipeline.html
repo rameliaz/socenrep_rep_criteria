@@ -47,9 +47,11 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a388a847b5d141a607149c02771cf2b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-6947cec482454f411c3ccdbf330c5913.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-a388a847b5d141a607149c02771cf2b0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6f94dcd73f1db2058cc31891472a604e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-5183b61f70722c810083ebb29681718f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-6f94dcd73f1db2058cc31891472a604e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -543,7 +545,7 @@ ul.task-list li input[type="checkbox"] {
 <tr class="header">
 <th style="text-align: left;">Badge</th>
 <th style="text-align: left;">What the check confirmed</th>
-<th style="text-align: left;">What it does not confirm</th>
+<th style="text-align: left;">What it does <strong>not</strong> confirm</th>
 </tr>
 </thead>
 <tbody>
@@ -555,12 +557,12 @@ ul.task-list li input[type="checkbox"] {
 <tr class="even">
 <td style="text-align: left;"><span class="badge tier-2">Tier 2 · Code executed</span></td>
 <td style="text-align: left;">The code ran to completion on another machine, or an independent certificate confirms it</td>
-<td style="text-align: left;">That the outputs match the article</td>
+<td style="text-align: left;">That the reproduced outputs match the manuscript</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="badge tier-3">Tier 3 · Results reproduced</span></td>
-<td style="text-align: left;">The outputs match the numbers, tables and figures in the article</td>
-<td style="text-align: left;">That the analysis is correct, or that the findings hold with new data</td>
+<td style="text-align: left;">The outputs match the numbers, tables and figures in the manuscript</td>
+<td style="text-align: left;">That the analysis is methodologically correct, or that the findings hold with new data</td>
 </tr>
 </tbody>
 </table>
@@ -570,15 +572,15 @@ ul.task-list li input[type="checkbox"] {
 <dl>
 <dt><span class="badge tier-1">Tier 1 · Materials accessed</span></dt>
 <dd>
-The checker could access the reproduction materials, which consist of the documentation, a license, the code and the data. Data that cannot be shared can still count if the package explains why, how to get full access, and that the data will be preserved. The code was <strong>not</strong> run and thus reproduced results were <strong>not</strong> checked. This is the highest badge a package can get if not all input datasets are in the package and there is no third-party certification.
+The checker could access the reproduction materials, which consist of the documentation, a license, the code and the data. Data that cannot be shared can still count if the package explains why, how to get full access, and that the data will be preserved. The code was <strong><em>not</em></strong> run and thus reproduced results were <strong><em>not</em></strong> checked. This is the highest badge a package can get if not all input datasets are in the package and there is no third-party certification.
 </dd>
 <dt><span class="badge tier-2">Tier 2 · Code executed</span></dt>
 <dd>
-The checker ran the code to completion on a machine other than the authors’, or an independent third party confirmed this in a certificate or signed letter. Its dependencies and computing environment are documented, and it ran without path or coding errors. The reproduced outputs were <strong>not</strong> yet compared with the original article.
+The checker ran the code to completion on a machine other than the authors’, or an independent third party confirmed this in a certificate or signed letter. Its dependencies and computing environment are documented, and it ran without path or coding errors. The reproduced outputs were <strong><em>not</em></strong> yet compared with the original manuscript.
 </dd>
 <dt><span class="badge tier-3">Tier 3 · Results reproduced</span></dt>
 <dd>
-The outputs of the code (numbers, tables and figures) match those reported in the article, apart from rounding and formatting, and the code does what the article says it does. This confirms <em>computational</em> reproducibility only: the same results come out of the same data and code. It says nothing about whether the analysis is methodologically correct, or whether the findings would hold with new data.
+The outputs of the code (numbers, tables and figures) match those reported in the manuscript, apart from rounding and formatting, and the code does what the manuscript says it does. This confirms <em>computational</em> reproducibility only: the same results come out of the same data and code. It says nothing about whether the analysis is methodologically correct, or whether the findings would hold with new data.
 </dd>
 </dl>
 <div class="callout callout-style-default callout-caution callout-titled">
@@ -591,7 +593,7 @@ Caution
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Badge <strong>do not</strong> say anything about the quality, importance or methodological correctness of the research. A package without a badge, or with a lower one, may simply rely on data that cannot be shared.</p>
+<p>Badges <strong>do not</strong> say anything about the quality, importance or methodological correctness of the analysis. A package without a badge, or with a lower one, may simply rely on data that cannot be shared.</p>
 </div>
 </div>
 </section>
@@ -642,46 +644,63 @@ Caution
 <h2 class="anchored" data-anchor-id="rules-of-the-badge-system">Rules of the badge system</h2>
 <ol type="1">
 <li>In order to get a badge, a reproduction package must <strong>fully meet</strong> all <strong>applicable core criteria</strong> of that tier and of every lower tier.</li>
-<li>Each reproduction package gets <strong>a summary</strong> of how many criteria (core and recommended) are met, partially met, not met, and not applicable, and <strong>a badge</strong> if rule 1 is met.</li>
-<li>If not all input datasets are in the package and there is no <a href="./criteria/tier-3/third-party-certification.html">third-party certification</a>, only the Tier 1 criteria are assessed, so the package can get at most the <code>materials accessed</code> badge. The summary then covers only the Tier 1 criteria; findings on the other data-independent criteria can be reported as comments.</li>
+<li>Every reproduction package gets <strong>a summary</strong> of how many criteria (core and recommended) are met, partially met, not met, and not applicable, and <strong>a badge</strong> if rule 1 is met.</li>
+<li>If not all input datasets are in the package and there is no <a href="./criteria/tier-3/third-party-certification.html">third-party certification</a>, only the Tier 1 criteria are assessed, so the package can get at most the <span class="badge tier-1">Tier 1 · Materials accessed</span> badge. The summary then covers only the Tier 1 criteria; findings on the other data-independent criteria can be reported as comments.</li>
 <li>If not all input datasets are in the package but the package has <a href="./criteria/tier-3/third-party-certification.html">third-party certification</a>, the data-dependent, core criteria (path resolution, coding error handling, numerical output match, and table and figure match) are rated from the certificate or the signed letter.
 <ul>
-<li>A criterion is fully met only if the certificate or a signed letter, issued by an independent party, explicitly confirms it, e.g.&nbsp;that the code ran to completion (<em>Code executed</em>) or that all results were reproduced (<em>Results reproduced</em>).</li>
+<li>A criterion is fully met only if the certificate or a signed letter, issued by an independent party, explicitly confirms it, e.g.&nbsp;that the code ran to completion, i.e., <span class="badge tier-2">Tier 2 · Code executed</span> or that all results were reproduced, i.e., <span class="badge tier-3">Tier 3 · Results reproduced</span>.</li>
 </ul></li>
 </ol>
 </section>
 <section id="order-of-checking" class="level2">
 <h2 class="anchored" data-anchor-id="order-of-checking">Order of checking</h2>
-<p>A reproduction package contains the manuscript, a README, the code (R or Stata) and a codebook (not needed if all data are generated by the code), plus, <em>optionally</em>, the datasets (included in the package, or deposited separately under a PID/DOI) and a log file (Stata). It is checked in four steps:</p>
-<ol type="1">
-<li><strong>Data situation check.</strong> This sorts the package into one of four routes:
+<p>A reproduction package contains the manuscript (<code>PDF</code> or <code>html</code>) and supplements, which are:</p>
 <ul>
-<li><strong>Route 1a</strong>: all datasets are generated by the code (not downloaded). All tiers are possible, and N/A conditions A and B apply.</li>
-<li><strong>Route 1b</strong>: all input datasets are in the package (included or downloadable under a PID/DOI). All tiers are possible, and N/A condition B applies.</li>
+<li>A README file, which can be generated automatically using <a href="https://dime-worldbank.github.io/wb-reproducible-research-repository-automation/">World Bank README Generator</a>, or authors can download the <a href="https://social-science-data-editors.github.io/template_README/">template provided by Social Science Data Editors</a></li>
+<li><i class="fa-brands fa-r-project" title="R" aria-label="r-project"></i> or <img src="images/stata.svg" style="vertical-align:-0.125em;height:1em" alt="Stata"> codes</li>
+<li>A codebook (not needed if all data are generated by the code)</li>
+<li>Datasets (included in the package, or deposited separately under a PID/DOI - <em>optional</em>); and</li>
+<li>A <img src="images/stata.svg" style="vertical-align:-0.125em;height:1em" alt="Stata"> log file (<em>optional</em>)</li>
+</ul>
+<p>Each reproduction package is checked in four steps:</p>
+<section id="step-1-data-situation-check" class="level3">
+<h3 class="anchored" data-anchor-id="step-1-data-situation-check">Step 1 <strong>Data situation check</strong></h3>
+<p>This sorts the package into one of four routes:</p>
+<ul>
+<li><strong>Route 1a</strong>: all datasets are generated by the code (not downloaded). All tiers are possible, and <code>na_a</code> and <code>na_b</code> apply.</li>
+<li><strong>Route 1b</strong>: all input datasets are in the package (included or downloadable under a PID/DOI). All tiers are possible, and <code>na_b</code> applies.</li>
 <li><strong>Route 1c</strong>: not all input datasets are in the package, but there is third-party certification or a signed letter from an independent party. All tiers are possible.</li>
-<li><strong>Route 1d</strong>: not all input datasets are in the package, and there is no certification. The package can get at most the <em>Materials accessed</em> badge.</li>
-</ul></li>
-<li><strong>Data-independent criteria check.</strong> These can be checked without the data being in the package:
+<li><strong>Route 1d</strong>: not all input datasets are in the package, and there is no certification. The package can get at most the <span class="badge tier-1">Tier 1 · Materials accessed</span> badge.</li>
+</ul>
+</section>
+<section id="step-2.-data-independent-criteria-check" class="level3">
+<h3 class="anchored" data-anchor-id="step-2.-data-independent-criteria-check">Step 2. <strong>Data-independent criteria check</strong></h3>
+<p>These can be checked without the data being in the package:</p>
 <ul>
 <li>core: <a href="./criteria/tier-1/documentation.html">documentation</a>, <a href="./criteria/tier-1/data-provenance.html">data provenance</a>, <a href="./criteria/tier-1/license.html">license</a>, <a href="./criteria/tier-1/code-deposit.html">code deposit</a>, <a href="./criteria/tier-1/data-deposit.html">data deposit</a>, <a href="./criteria/tier-2/dependency-resolution.html">dependency resolution</a>, <a href="./criteria/tier-2/computing-environment.html">computing environment</a>, <a href="./criteria/tier-3/codes-consistent-with-claims.html">codes consistent with claims</a></li>
 <li>recommended: <a href="./criteria/tier-1/artifacts-longevity-sustainability.html">artifacts longevity/sustainability</a>, <a href="./criteria/tier-2/code-annotation.html">code annotation</a>, <a href="./criteria/tier-2/workflow-reproduction-tree.html">workflow/reproduction tree</a>, <a href="./criteria/tier-2/version-control.html">version control</a>, <a href="./criteria/tier-2/commands-logs-traceability.html">commands logs traceability</a>, <a href="./criteria/tier-2/test-code-coverage.html">test code coverage</a></li>
 <li>two of these depend on the data situation. <strong>Code deposit</strong>: if only raw data are included, the cleaning code must be included too. <strong>Data deposit</strong>: if data cannot be shared, the reason, how to obtain full access, and a commitment to preserve the data must be documented.</li>
-</ul></li>
-<li><strong>Data-dependent criteria check.</strong> These can only be checked with the data, so this step depends on the route:
+</ul>
+</section>
+<section id="step-3.-data-dependent-criteria-check" class="level3">
+<h3 class="anchored" data-anchor-id="step-3.-data-dependent-criteria-check">Step 3. <strong>Data-dependent criteria check</strong></h3>
+<p>These can only be checked with the data, so this step depends on the route:</p>
 <ul>
 <li><strong>Step 3a</strong> (routes 1a and 1b): run the code and check the core criteria <a href="./criteria/tier-2/path-resolution.html">path resolution</a>, <a href="./criteria/tier-2/coding-error-handling.html">coding error handling</a>, <a href="./criteria/tier-3/numerical-output-match.html">numerical output match</a> and <a href="./criteria/tier-3/table-and-figure-match.html">table and figure match</a>, and the recommended criteria <a href="./criteria/tier-2/code-runs-without-manual-intervention.html">code runs without manual intervention</a> and <a href="./criteria/tier-2/dynamic-code-inspection.html">dynamic code inspection</a>.</li>
 <li><strong>Step 3b</strong> (route 1c): evaluate the four core criteria from the signed letter from independent reproducers or the certificate (rule 4). See <a href="./criteria/tier-3/third-party-certification.html">third-party certification</a>.</li>
 <li><strong>No Step 3</strong> (route 1d): only the Tier 1 criteria are assessed (rule 3).</li>
-</ul></li>
-<li><strong>Award the badge.</strong> Apply rule 1:
+</ul>
+</section>
+<section id="step-4.-award-the-badge" class="level3">
+<h3 class="anchored" data-anchor-id="step-4.-award-the-badge">Step 4. <strong>Award the badge</strong></h3>
 <ul>
 <li><strong>No badge</strong>: not all applicable Tier 1 core criteria are fully met.</li>
-<li><code>materials accessed</code>: all applicable Tier 1 core criteria are fully met, but the package is on route 1d or not all applicable Tier 2 core criteria are fully met.</li>
-<li><code>code executed</code>: all applicable Tier 1 and Tier 2 core criteria are fully met, but not all applicable Tier 3 core criteria.</li>
-<li><code>results reproduced</code>: all applicable core criteria of all three tiers are fully met.</li>
-</ul></li>
-</ol>
+<li><span class="badge tier-1">Tier 1 · Materials accessed</span>: all applicable Tier 1 core criteria are fully met, but the package is on route 1d or not all applicable Tier 2 core criteria are fully met.</li>
+<li><span class="badge tier-2">Tier 2 · Code executed</span>: all applicable Tier 1 and Tier 2 core criteria are fully met, but not all applicable Tier 3 core criteria.</li>
+<li><span class="badge tier-3">Tier 3 · Results reproduced</span>: all applicable core criteria of all three tiers are fully met.</li>
+</ul>
 <p>Within criteria checks (step 2 and 3), always check criteria with a lower <strong>check order</strong> first. The number counts the prerequisite steps above a criterion (0 = no prerequisite coded, — = no prerequisite links coded at all). Each criterion page lists what it <strong>builds on</strong> and what it is a <strong>prerequisite for</strong>; the <a href="./graph.html">Dependency graph</a> shows all links at once.</p>
+</section>
 </section>
 <section id="visual-illustration-of-the-pipeline" class="level2">
 <h2 class="anchored" data-anchor-id="visual-illustration-of-the-pipeline">Visual illustration of the pipeline</h2>

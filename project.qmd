@@ -7,13 +7,13 @@ toc: false
 
 Studies have repeatedly found that a substantial share of published research in economics and the social sciences cannot be reproduced. Checking reproducibility takes a lot of time and earns little recognition, so it often gets skipped, whether authors are checking their own work or editors, reviewers and other researchers are checking someone else's.
 
-SocEnRep develops and evaluates an e-research toolchain that automates these checks. The toolchain takes a paper (PDF or HTML) and its supplements (code, data, README), runs the Stata or R code, compares the results with the regression tables in the paper, and reports any inconsistencies. It is built for authors, reviewers and journal editors. The information it extracts, such as regression specifications and results, will also go into a searchable database for meta-research. Training materials and workshops, mainly for early-career researchers, support the use of the tools.
+SocEnRep develops and evaluates an e-research toolchain that automates these checks. The toolchain takes a paper (PDF or HTML) and its supplements (code, data, README), runs the ![Stata](images/stata.svg){height="1em" style="vertical-align:-0.125em"} or {{< fa brands r-project title="R" >}} code, compares the results with the regression tables in the paper, and reports any inconsistencies. It is built for authors, reviewers and journal editors. The information it extracts, such as regression specifications and results, will also go into [a searchable database for meta-research](https://ejd.econ.mathematik.uni-ulm.de/). Training materials and workshops, mainly for early-career researchers, support the use of the tools.
 
 The pilot version of the toolchain can be accessed on [<i class="bi bi-github"></i> repboxr](https://repboxr.r-universe.dev/packages).
 
 ## The (computational) reproducibility rubric
 
-The rubric comes from the project's work at the Center for Advanced Internet Studies (CAIS), which covers requirements analysis and best practices, reproducibility badges, and dissemination and training. Its criteria are drawn from a scoping review of {{< var n_papers >}} publications on assessing reproducibility, listed on the [Sources](sources.qmd) page. The rubric is a *working draft* of the criteria for the three badges (*Materials accessed*, *Code executed* and *Results reproduced*) described on the [Badge pipeline](pipeline.qmd) page.
+The rubric comes from the project's work at the Center for Advanced Internet Studies (CAIS), which covers requirements analysis and best practices, reproducibility badges, and dissemination and training. Its criteria are drawn from a scoping review of {{< var n_papers >}} publications on assessing reproducibility, listed on the [Sources](sources.qmd) page. The rubric is a *working draft* of the criteria for the three badges ([{{< var tier_1 >}}]{.badge .tier-1}, [{{< var tier_2 >}}]{.badge .tier-2} and [{{< var tier_3 >}}]{.badge .tier-3}) described on the [Badge pipeline](pipeline.qmd) page.
 
 ## Team
 
