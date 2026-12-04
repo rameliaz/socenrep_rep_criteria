@@ -62,7 +62,7 @@ A reproduction package contains the manuscript (`PDF` or `html`) and supplements
    
 Each reproduction package is checked in four steps:
 
-### Step 1 **Data situation check** 
+### Step 1. **Data situation check** 
 
 This sorts the package into one of four routes:
 

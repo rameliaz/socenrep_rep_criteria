@@ -409,10 +409,11 @@ na_rows <- tibble(key = na$key[-1], value = na$value[-1], code = str_extract(key
 if (anyNA(na_crit$code) || !all(na_crit$code %in% na_rows$code))
   warning("not_applicable names no condition, or one missing from Addinfo, for: ",
           toString(filter(na_crit, is.na(code) | !code %in% na_rows$code)$criterion))
-# Widths go in tbl-colwidths: Quarto ignores the dash ratio in tables that contain links
-write_if_changed(c(glue("| {md(na$key[1])} | {md(na$value[1])} | Criteria that do not apply |"),
+# Widths go in tbl-colwidths: Quarto ignores the dash ratio in tables that contain links.
+# Each condition also shows its variable name in the data, `na_<letter>` (e.g. A -> `na_a`).
+write_if_changed(c(glue("| `na` package condition | {md(na$value[1])} | Criteria that do not apply |"),
                    "|:--|:--|:--|",
-                   glue("| {md(na_rows$key)} | {md_inline(na_rows$value)} | {na_dash(na_rows$criteria)} |"), "",
+                   glue("| {md(na_rows$key)}; `na_{str_to_lower(na_rows$code)}` | {md_inline(na_rows$value)} | {na_dash(na_rows$criteria)} |"), "",
                    ': {tbl-colwidths="[22,48,30]"}'),
                  here::here("_generated", "na_conditions.md"))
 
