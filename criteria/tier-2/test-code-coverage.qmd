@@ -1,6 +1,6 @@
 ---
 title: Test code coverage
-subtitle: '[Tier 2 · Executable - Silver]{.badge .tier-2} [recommended]{.badge .status-recommended}'
+subtitle: '[Tier 2 · Code executed]{.badge .tier-2} [recommended]{.badge .status-recommended}'
 description: The code includes tests, and the share of the code they cover is checked
   and reported.
 order: 18

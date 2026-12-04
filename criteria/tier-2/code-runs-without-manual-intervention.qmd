@@ -1,6 +1,6 @@
 ---
 title: Code runs without manual intervention
-subtitle: '[Tier 2 · Executable - Silver]{.badge .tier-2} [recommended]{.badge .status-recommended}'
+subtitle: '[Tier 2 · Code executed]{.badge .tier-2} [recommended]{.badge .status-recommended}'
 description: The full analysis runs from a single entry point (e.g. a master script
   or Makefile) in the correct order and non-interactively, with no manual steps, GUI
   clicks or copying of results between scripts.

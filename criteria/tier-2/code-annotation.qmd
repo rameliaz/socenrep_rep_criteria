@@ -1,6 +1,6 @@
 ---
 title: Code annotation
-subtitle: '[Tier 2 · Executable - Silver]{.badge .tier-2} [recommended]{.badge .status-recommended}'
+subtitle: '[Tier 2 · Code executed]{.badge .tier-2} [recommended]{.badge .status-recommended}'
 description: 'The code is commented and structured so that a reader can follow what
   each part does: script headers state purpose, inputs and outputs, and comments show
   which section produces which table or figure.'

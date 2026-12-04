@@ -1,6 +1,6 @@
 ---
 title: Commands logs traceability
-subtitle: '[Tier 2 · Executable - Silver]{.badge .tier-2} [recommended]{.badge .status-recommended}'
+subtitle: '[Tier 2 · Code executed]{.badge .tier-2} [recommended]{.badge .status-recommended}'
 description: A log of the commands used to set up the environment and run the analysis
   is kept, so the setup can be recreated step by step.
 order: 17

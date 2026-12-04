@@ -3,21 +3,52 @@ title: "Badge pipeline"
 toc: false
 ---
 
+## Badges
+
+| Badge | What the check confirmed | What it does not confirm |
+|:------|:-------------------------|:-------------------------|
+| [{{< var tier_1 >}}]{.badge .tier-1} | Documentation, license, code and data are in the package, or the package documents how to get data that cannot be shared | That the code runs |
+| [{{< var tier_2 >}}]{.badge .tier-2} | The code ran to completion on another machine, or an independent certificate confirms it | That the outputs match the article |
+| [{{< var tier_3 >}}]{.badge .tier-3} | The outputs match the numbers, tables and figures in the article | That the analysis is correct, or that the findings hold with new data |
+
+: {tbl-colwidths="[26,44,30]"}
+
+### What does each badge mean
+
+The badges are cumulative: a package can only get a badge if it also meets the core criteria of every lower tier. Each badge records what a check confirmed, at the time of the check and for the package version that was checked.
+
+[{{< var tier_1 >}}]{.badge .tier-1}
+: The checker could access the reproduction materials, which consist of the documentation, a license, the code and the data. Data that cannot be shared can still count if the package explains why, how to get full access, and that the data will be preserved. The code was **not** run and thus reproduced results were **not** checked. This is the highest badge a package can get if not all input datasets are in the package and there is no third-party certification.
+
+[{{< var tier_2 >}}]{.badge .tier-2}
+: The checker ran the code to completion on a machine other than the authors', or an independent third party confirmed this in a certificate or signed letter. Its dependencies and computing environment are documented, and it ran without path or coding errors. The reproduced outputs were **not** yet compared with the original article.
+
+[{{< var tier_3 >}}]{.badge .tier-3}
+: The outputs of the code (numbers, tables and figures) match those reported in the article, apart from rounding and formatting, and the code does what the article says it does. This confirms *computational* reproducibility only: the same results come out of the same data and code. It says nothing about whether the analysis is methodologically correct, or whether the findings would hold with new data.
+
+::: {.callout-caution}
+
+Badge **do not** say anything about the quality, importance or methodological correctness of the research. A package without a badge, or with a lower one, may simply rely on data that cannot be shared.
+
+:::
+
 ## Evaluating a criterion
 
-Every criterion page states what a package must show for the criterion to be **met**, **partially met** or **not met**. The note under each rating lists the sources it is based on; the #IDs link to the [Sources](sources.qmd) page.
+Every criterion page states what a package must show for the criterion to be `met`, `partially met` or `not met`. The note under each rating lists the sources it is based on; the #IDs link to the [Sources](sources.qmd) page.
 
-A criterion is **not applicable** only under the four conditions A–D defined below. Anything else that is missing counts as not met.
+A criterion is `not applicable` only under the four conditions A–D defined below. Anything else that is missing counts as not met.
 
 {{< include _generated/na_conditions.md >}}
+
+Each criterion is either `core` (required for its tier) or `recommended` (good practice, but not required for obtain a badge). 
 
 ## Rules of the badge system
 
 1. In order to get a badge, a reproduction package must **fully meet** all **applicable core criteria** of that tier and of every lower tier.
 2. Each reproduction package gets **a summary** of how many criteria (core and recommended) are met, partially met, not met, and not applicable, and **a badge** if rule 1 is met.
-3. If not all input datasets are in the package and there is no [third-party certification](criteria/tier-3/third-party-certification.qmd), only the Tier 1 criteria are assessed, so the package can get at most Bronze. The summary then covers only the Tier 1 criteria; findings on the other data-independent criteria can be reported as comments.
+3. If not all input datasets are in the package and there is no [third-party certification](criteria/tier-3/third-party-certification.qmd), only the Tier 1 criteria are assessed, so the package can get at most the `materials accessed` badge. The summary then covers only the Tier 1 criteria; findings on the other data-independent criteria can be reported as comments.
 4. If not all input datasets are in the package but the package has [third-party certification](criteria/tier-3/third-party-certification.qmd), the data-dependent, core criteria (path resolution, coding error handling, numerical output match, and table and figure match) are rated from the certificate or the signed letter. 
-   - A criterion is fully met only if the certificate or a signed letter, issued by an independent party, explicitly confirms it, e.g. that the code ran to completion (Silver) or that all results were reproduced (Gold).
+   - A criterion is fully met only if the certificate or a signed letter, issued by an independent party, explicitly confirms it, e.g. that the code ran to completion (*Code executed*) or that all results were reproduced (*Results reproduced*).
 
 ## Order of checking
 
@@ -27,7 +58,7 @@ A reproduction package contains the manuscript, a README, the code (R or Stata) 
    - **Route 1a**: all datasets are generated by the code (not downloaded). All tiers are possible, and N/A conditions A and B apply.
    - **Route 1b**: all input datasets are in the package (included or downloadable under a PID/DOI). All tiers are possible, and N/A condition B applies.
    - **Route 1c**: not all input datasets are in the package, but there is third-party certification or a signed letter from an independent party. All tiers are possible.
-   - **Route 1d**: not all input datasets are in the package, and there is no certification. The package can get at most Bronze.
+   - **Route 1d**: not all input datasets are in the package, and there is no certification. The package can get at most the *Materials accessed* badge.
 2. **Data-independent criteria check.** These can be checked without the data being in the package:
    - core: [documentation](criteria/tier-1/documentation.qmd), [data provenance](criteria/tier-1/data-provenance.qmd), [license](criteria/tier-1/license.qmd), [code deposit](criteria/tier-1/code-deposit.qmd), [data deposit](criteria/tier-1/data-deposit.qmd), [dependency resolution](criteria/tier-2/dependency-resolution.qmd), [computing environment](criteria/tier-2/computing-environment.qmd), [codes consistent with claims](criteria/tier-3/codes-consistent-with-claims.qmd)
    - recommended: [artifacts longevity/sustainability](criteria/tier-1/artifacts-longevity-sustainability.qmd), [code annotation](criteria/tier-2/code-annotation.qmd), [workflow/reproduction tree](criteria/tier-2/workflow-reproduction-tree.qmd), [version control](criteria/tier-2/version-control.qmd), [commands logs traceability](criteria/tier-2/commands-logs-traceability.qmd), [test code coverage](criteria/tier-2/test-code-coverage.qmd)
@@ -38,9 +69,9 @@ A reproduction package contains the manuscript, a README, the code (R or Stata) 
    - **No Step 3** (route 1d): only the Tier 1 criteria are assessed (rule 3).
 4. **Award the badge.** Apply rule 1:
    - **No badge**: not all applicable Tier 1 core criteria are fully met.
-   - **Bronze**: all applicable Tier 1 core criteria are fully met, but the package is on route 1d or not all applicable Tier 2 core criteria are fully met.
-   - **Silver**: all applicable Tier 1 and Tier 2 core criteria are fully met, but not all applicable Tier 3 core criteria.
-   - **Gold**: all applicable core criteria of all three tiers are fully met.
+   - [{{< var tier_1 >}}]{.badge .tier-1}: all applicable Tier 1 core criteria are fully met, but the package is on route 1d or not all applicable Tier 2 core criteria are fully met.
+   - `code executed`: all applicable Tier 1 and Tier 2 core criteria are fully met, but not all applicable Tier 3 core criteria.
+   - `results reproduced`: all applicable core criteria of all three tiers are fully met.
 
 Within criteria checks (step 2 and 3), always check criteria with a lower **check order** first. The number counts the prerequisite steps above a criterion (0 = no prerequisite coded, — = no prerequisite links coded at all). Each criterion page lists what it **builds on** and what it is a **prerequisite for**; the [Dependency graph](graph.qmd) shows all links at once.
 

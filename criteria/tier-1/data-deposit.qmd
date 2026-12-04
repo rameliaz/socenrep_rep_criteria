@@ -1,6 +1,6 @@
 ---
 title: Data deposit
-subtitle: '[Tier 1 · Available - Bronze]{.badge .tier-1} [core]{.badge .status-core}
+subtitle: '[Tier 1 · Materials accessed]{.badge .tier-1} [core]{.badge .status-core}
   [endorsement]{.badge .reason tabindex="0" role="button" data-bs-toggle="popover"
   data-bs-trigger="focus" data-bs-placement="bottom" data-bs-html="true" data-bs-title="Why
   is this criterion core?" data-bs-content="<p><b>endorsement: invoked by at least

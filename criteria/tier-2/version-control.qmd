@@ -1,6 +1,6 @@
 ---
 title: Version control
-subtitle: '[Tier 2 · Executable - Silver]{.badge .tier-2} [recommended]{.badge .status-recommended}'
+subtitle: '[Tier 2 · Code executed]{.badge .tier-2} [recommended]{.badge .status-recommended}'
 description: Code, and where feasible data, is kept under a version control system
   such as Git, so that its history is tracked and the exact version used for the paper
   can be identified (e.g. by a commit hash or tagged release).

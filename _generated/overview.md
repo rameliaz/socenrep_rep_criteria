@@ -1,4 +1,4 @@
-## Tier 1 · Available - Bronze
+## Tier 1 · Materials accessed
 
 ::: {.criteria-table}
 | Criterion | Status | Sources | Check order | Definition |
@@ -11,7 +11,7 @@
 | [Artifacts longevity/sustainability](criteria/tier-1/artifacts-longevity-sustainability.qmd) | [recommended]{.badge .status-recommended} | 9 | — | The package is meant to stay usable after publication: the authors commit to preserving data and code for a stated period and keep them runnable as software and dependencies change, for example by maintaining the code or rebuilding the environment. |
 :::
 
-## Tier 2 · Executable - Silver
+## Tier 2 · Code executed
 
 ::: {.criteria-table}
 | Criterion | Status | Sources | Check order | Definition |
@@ -29,7 +29,7 @@
 | [Test code coverage](criteria/tier-2/test-code-coverage.qmd) | [recommended]{.badge .status-recommended} | 1 | — | The code includes tests, and the share of the code they cover is checked and reported. |
 :::
 
-## Tier 3 · Reproducible - Gold
+## Tier 3 · Results reproduced
 
 ::: {.criteria-table}
 | Criterion | Status | Sources | Check order | Definition |

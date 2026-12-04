@@ -1,6 +1,6 @@
 ---
 title: Workflow/reproduction tree
-subtitle: '[Tier 2 · Executable - Silver]{.badge .tier-2} [recommended]{.badge .status-recommended}'
+subtitle: '[Tier 2 · Code executed]{.badge .tier-2} [recommended]{.badge .status-recommended}'
 description: The package documents which code and data files produce each table and
   figure in the paper, for example as a diagram or table that traces every display
   item back to its scripts and inputs.

@@ -42,11 +42,11 @@ website:
     contents:
       - text: Overview
         href: index.qmd
-      - section: "Tier 1 · Available - Bronze"
+      - section: "Tier 1 · Materials accessed"
         contents: "criteria/tier-1/*.qmd"
-      - section: "Tier 2 · Executable - Silver"
+      - section: "Tier 2 · Code executed"
         contents: "criteria/tier-2/*.qmd"
-      - section: "Tier 3 · Reproducible - Gold"
+      - section: "Tier 3 · Results reproduced"
         contents: "criteria/tier-3/*.qmd"
   page-footer:
     left: "Generated from {{< var rubric_file >}}"

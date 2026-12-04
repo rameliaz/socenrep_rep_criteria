@@ -1,6 +1,6 @@
 ---
 title: Artifacts longevity/sustainability
-subtitle: '[Tier 1 · Available - Bronze]{.badge .tier-1} [recommended]{.badge .status-recommended}'
+subtitle: '[Tier 1 · Materials accessed]{.badge .tier-1} [recommended]{.badge .status-recommended}'
 description: 'The package is meant to stay usable after publication: the authors commit
   to preserving data and code for a stated period and keep them runnable as software
   and dependencies change, for example by maintaining the code or rebuilding the environment.'

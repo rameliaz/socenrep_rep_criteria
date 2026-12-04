@@ -1,6 +1,6 @@
 ---
 title: Dynamic code inspection
-subtitle: '[Tier 2 · Executable - Silver]{.badge .tier-2} [recommended]{.badge .status-recommended}'
+subtitle: '[Tier 2 · Code executed]{.badge .tier-2} [recommended]{.badge .status-recommended}'
 description: A reproducer can explore how the code behaves by running it with small
   modifications, inspecting intermediate results, or applying code-analysis tools.
 order: 14

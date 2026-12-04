@@ -1,10 +1,10 @@
 ---
 title: Path resolution
-subtitle: '[Tier 2 · Executable - Silver]{.badge .tier-2} [core]{.badge .status-core}
-  [structural]{.badge .reason tabindex="0" role="button" data-bs-toggle="popover"
-  data-bs-trigger="focus" data-bs-placement="bottom" data-bs-html="true" data-bs-title="Why
-  is this criterion core?" data-bs-content="<p>endorsement: invoked by at least 20
-  sources and framed as a rule (injunctive) by at least 50% of them (10 sources).</p><p><b>structural:
+subtitle: '[Tier 2 · Code executed]{.badge .tier-2} [core]{.badge .status-core} [structural]{.badge
+  .reason tabindex="0" role="button" data-bs-toggle="popover" data-bs-trigger="focus"
+  data-bs-placement="bottom" data-bs-html="true" data-bs-title="Why is this criterion
+  core?" data-bs-content="<p>endorsement: invoked by at least 20 sources and framed
+  as a rule (injunctive) by at least 50% of them (10 sources).</p><p><b>structural:
   fails that rule but is named as a parent of another criterion on a link asserted
   by at least 3 sources.</b></p>"}'
 description: 'The code finds its input and output files on any machine without edits:

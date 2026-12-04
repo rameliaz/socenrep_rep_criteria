@@ -53,9 +53,11 @@ evidence <- read_excel(wb, sheet = "Text evidence")
 addinfo  <- read_excel(wb, sheet = "Addinfo", col_names = c("key", "value"))
 corpus   <- read_excel(corpus_path, sheet = "Literature") |> rename(paper_id = `No.`)
 
-# Badge awarded per tier, shown with the tier name throughout the site
-medal  <- c(`1` = "Bronze", `2` = "Silver", `3` = "Gold")
-rubric <- mutate(rubric, tier_label = as.character(glue("Tier {tier} · {tier_name} - {medal[as.character(tier)]}")))
+# Badge awarded per tier, worded as an attestation of the check (decided 2026-12-04): it says
+# what the checker did, not how good the research is. Replaces the workbook's tier_name
+# (Available / Executable / Reproducible) and the former Bronze / Silver / Gold.
+badge  <- c(`1` = "Materials accessed", `2` = "Code executed", `3` = "Results reproduced")
+rubric <- mutate(rubric, tier_label = as.character(glue("Tier {tier} · {badge[as.character(tier)]}")))
 
 # The workbook has pct_injunctive and pct_tacit but not pct_descriptive. Recount the
 # framing from the Text evidence sheet as rubric_tiers.R does (one row per source x
@@ -312,9 +314,13 @@ invisible(file.remove(here::here("criteria", stale)))
 
 # ---- Prerequisite graph ----------------------------------------------------
 
-# Bronze / Silver / Gold, as $tier-1..3 in theme.scss; borders are darker shades
-tier_fill   <- c(`1` = "#cd7f32", `2` = "#c0c0c0", `3` = "#ffd700")
-tier_border <- c(`1` = "#8c5523", `2` = "#7d7f83", `3` = "#b39500")
+# Tier colors are read from $tier-1..3 in theme.scss, so they are defined in one place;
+# borders are the same colors darkened
+theme <- readLines(here::here("theme.scss"))
+m <- na.omit(str_match(theme, "^\\$tier-([123]):\\s*(#[0-9a-fA-F]{6})"))
+tier_fill   <- setNames(m[, 3], m[, 2])
+if (length(tier_fill) != 3) stop("theme.scss must define $tier-1, $tier-2 and $tier-3 as #rrggbb")
+tier_border <- setNames(rgb(t(col2rgb(tier_fill)) * 0.68, maxColorValue = 255), names(tier_fill))
 min_strong  <- 3L  # same threshold as the 'structural' core_reason rule
 
 # Writes <name>.dot plus <name>_unlinked.md, which lists the criteria left out

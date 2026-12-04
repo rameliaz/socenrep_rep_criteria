@@ -2,9 +2,9 @@
 title: "How to use the rubric"
 ---
 
-## Tiers and badges
+## Criteria tiers
 
-The rubric has {{< var n_criteria >}} criteria in three tiers. Each tier corresponds to a badge, and a criterion's tier follows from its coded dimension:
+The rubric has {{< var n_criteria >}} criteria in three tiers. Each tier corresponds to a badge, and a criterion's tier follows from its coded dimension.
 
 | Tier | Dimension | Criteria | The criteria ask whether… |
 |:----------|:--------------|:--------|:---------------------------------------------------------|
@@ -12,12 +12,7 @@ The rubric has {{< var n_criteria >}} criteria in three tiers. Each tier corresp
 | {{< var tier_2 >}} | Executability | {{< var n_tier_2 >}} ({{< var n_core_tier_2 >}} core) | code runs on another machine and fully functional |
 | {{< var tier_3 >}} | Consistency | {{< var n_tier_3 >}} ({{< var n_core_tier_3 >}} core) | reproduced outputs exactly match what is reported in the article, apart from rounding and formatting |
 
-Each criterion is either **core** (required for its tier) or **recommended** (good practice, but not required for obtain a badge). 
-
-Core criteria also show why they are core, **endorsement** or **structural**.
-
 The full verification process is available on the [badge pipeline](pipeline.qmd) page.
-
 
 ## Evidence on the criterion page
 ### In the corpus

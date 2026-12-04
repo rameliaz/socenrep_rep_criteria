@@ -1,6 +1,6 @@
 ---
 title: Codes consistent with claims
-subtitle: '[Tier 3 · Reproducible - Gold]{.badge .tier-3} [core]{.badge .status-core}
+subtitle: '[Tier 3 · Results reproduced]{.badge .tier-3} [core]{.badge .status-core}
   [structural]{.badge .reason tabindex="0" role="button" data-bs-toggle="popover"
   data-bs-trigger="focus" data-bs-placement="bottom" data-bs-html="true" data-bs-title="Why
   is this criterion core?" data-bs-content="<p>endorsement: invoked by at least 20

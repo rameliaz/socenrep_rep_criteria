@@ -1,5 +1,5 @@
 ---
-title: "About the Project"
+title: "About the project"
 toc: false
 ---
 
@@ -9,11 +9,11 @@ Studies have repeatedly found that a substantial share of published research in 
 
 SocEnRep develops and evaluates an e-research toolchain that automates these checks. The toolchain takes a paper (PDF or HTML) and its supplements (code, data, README), runs the Stata or R code, compares the results with the regression tables in the paper, and reports any inconsistencies. It is built for authors, reviewers and journal editors. The information it extracts, such as regression specifications and results, will also go into a searchable database for meta-research. Training materials and workshops, mainly for early-career researchers, support the use of the tools.
 
-The early version of the toolchain development can be accessed on [<i class="bi bi-github"></i> repboxr](https://repboxr.r-universe.dev/packages).
+The pilot version of the toolchain can be accessed on [<i class="bi bi-github"></i> repboxr](https://repboxr.r-universe.dev/packages).
 
-## This rubric
+## The (computational) reproducibility rubric
 
-The rubric comes from the project's work at the Center for Advanced Internet Studies (CAIS), which covers requirements analysis and best practices, reproducibility badges, and dissemination and training. Its criteria are drawn from a scoping review of {{< var n_papers >}} publications on assessing reproducibility, listed on the [Sources](sources.qmd) page. The rubric is a *working draft* of the criteria for the Bronze, Silver and Gold badges described on the [Badge pipeline](pipeline.qmd) page.
+The rubric comes from the project's work at the Center for Advanced Internet Studies (CAIS), which covers requirements analysis and best practices, reproducibility badges, and dissemination and training. Its criteria are drawn from a scoping review of {{< var n_papers >}} publications on assessing reproducibility, listed on the [Sources](sources.qmd) page. The rubric is a *working draft* of the criteria for the three badges (*Materials accessed*, *Code executed* and *Results reproduced*) described on the [Badge pipeline](pipeline.qmd) page.
 
 ## Team
 
